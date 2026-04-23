@@ -1,0 +1,126 @@
+batch_id,response
+0,"[
+  {
+    ""source_id"": ""hn:15751444"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": null,
+    ""oc_version"": ""Beta 1"",
+    ""role"": null
+  },
+  {
+    ""source_id"": ""hn:44738123"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""informational"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": null,
+    ""oc_version"": null,
+    ""role"": null
+  },
+  {
+    ""source_id"": ""hn:46311367"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [""WordPress"", ""DotNetNuke""],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": null,
+    ""oc_version"": null,
+    ""role"": null
+  },
+  {
+    ""source_id"": ""mast:mastodon.social:109719238924688285"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": null,
+    ""oc_version"": null,
+    ""role"": ""developer""
+  },
+  {
+    ""source_id"": ""mast:mastodon.social:111544962772809732"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": null,
+    ""oc_version"": null,
+    ""role"": null
+  },
+  {
+    ""source_id"": ""mast:mastodon.social:112436153834781555"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": ""Content Warning Module"",
+    ""oc_version"": null,
+    ""role"": ""developer""
+  }
+]"
+1,"[
+  {
+    ""source_id"": ""mast:mastodon.social:112479166822335296"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": null,
+    ""oc_version"": null,
+    ""role"": ""developer""
+  },
+  {
+    ""source_id"": ""mast:mastodon.social:112611589652340925"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": ""DrewBrasher.OrchardCore.ContentWarning"",
+    ""oc_version"": null,
+    ""role"": ""developer""
+  },
+  {
+    ""source_id"": ""mast:mastodon.social:112854942323485828"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": ""Content Warning module"",
+    ""oc_version"": null,
+    ""role"": ""developer""
+  },
+  {
+    ""source_id"": ""mast:mastodon.social:114022285079439165"",
+    ""pain_points"": [""Confusing to use OAuth and OpenID in Orchard Core for user authentication in an Angular app""],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""negative"",
+    ""severity"": ""significant"",
+    ""module_mentioned"": null,
+    ""oc_version"": null,
+    ""role"": ""developer""
+  },
+  {
+    ""source_id"": ""devto:1959328"",
+    ""pain_points"": [],
+    ""feature_requests"": [],
+    ""competitors"": [],
+    ""sentiment"": ""positive"",
+    ""severity"": ""informational"",
+    ""module_mentioned"": ""Content Warning module"",
+    ""oc_version"": null,
+    ""role"": ""developer""
+  }
+]"

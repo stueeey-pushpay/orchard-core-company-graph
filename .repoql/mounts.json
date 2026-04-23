@@ -1,0 +1,154 @@
+[
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardDoc",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardDoc",
+    "sourceUri": "github://orchardcms/OrchardDoc",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore",
+    "sourceUri": "github://orchardcms/OrchardCore",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore.Commerce",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore.Commerce",
+    "sourceUri": "github://orchardcms/OrchardCore.Commerce",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore.Commerce.Translations",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore.Commerce.Translations",
+    "sourceUri": "github://orchardcms/OrchardCore.Commerce.Translations",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore.Translations",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore.Translations",
+    "sourceUri": "github://orchardcms/OrchardCore.Translations",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore.Website",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore.Website",
+    "sourceUri": "github://orchardcms/OrchardCore.Website",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore.Samples",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore.Samples",
+    "sourceUri": "github://orchardcms/OrchardCore.Samples",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "OrchardCore.Extensions",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/OrchardCore.Extensions",
+    "sourceUri": "github://orchardcms/OrchardCore.Extensions",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "themes",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/themes",
+    "sourceUri": "github://orchardcms/themes",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "modules",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/modules",
+    "sourceUri": "github://orchardcms/modules",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcms",
+    "pathPrefix": "TryOrchardCore",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcms/TryOrchardCore",
+    "sourceUri": "github://orchardcms/TryOrchardCore",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib.Modules",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib.Modules",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib.Modules",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib.Themes",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib.Themes",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib.Themes",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib.Testing",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib.Testing",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib.Testing",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib.Samples",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib.Samples",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib.Samples",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib.PoExtractor",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib.PoExtractor",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib.PoExtractor",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "orchardcorecontrib",
+    "pathPrefix": "OrchardCoreContrib.Translations",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/orchardcorecontrib/OrchardCoreContrib.Translations",
+    "sourceUri": "github://orchardcorecontrib/OrchardCoreContrib.Translations",
+    "enableWatching": false
+  },
+  {
+    "scheme": "github",
+    "authority": "pushpay",
+    "pathPrefix": "pushpay-for-robots",
+    "localPath": "/Users/stuartwilson/Documents/Source/knowledge-graph/.repoql/cache/imports/github/pushpay/pushpay-for-robots",
+    "sourceUri": "github://pushpay/pushpay-for-robots",
+    "enableWatching": false
+  }
+]

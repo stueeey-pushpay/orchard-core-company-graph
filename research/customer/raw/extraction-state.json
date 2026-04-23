@@ -1,0 +1,201 @@
+{
+  "sources": {
+    "devto": {
+      "captured_at": "2026-04-23T03:01:24Z",
+      "query": "tags: orchardcore, orchard-cms, orchardcms (list + per-article fetch)",
+      "rows": 1
+    },
+    "hackernews": {
+      "captured_at": "2026-04-23T03:01:07Z",
+      "query": "orchard core | orchardcms | orchardcore (tags=story + tags=comment, Algolia HN)",
+      "rows": 451
+    },
+    "mastodon": {
+      "captured_at": "2026-04-23T03:02:50Z",
+      "query": "mastodon.social: /api/v2/search (q=orchardcore,orchard cms,orchard core), /api/v1/timelines/tag/{orchardcore,orchardcms}",
+      "rows": 7
+    },
+    "reddit": {
+      "captured_at": "2026-04-23T03:06:38Z",
+      "query": "orchard core | orchardcms | orchardcore (posts + comments, search.json)",
+      "rows": 354
+    },
+    "stackoverflow": {
+      "captured_at": "2026-04-23T03:03:02Z",
+      "query": "tags: orchardcms, orchardcms-1.x, orchardcms-modules, orchardcore (questions + answers)",
+      "rows": 3667
+    },
+    "github-discussions": {
+      "captured_at": "2026-04-23T03:42:00Z",
+      "per_repo": {
+        "orchardcms/OrchardCore": {
+          "rows": 2007,
+          "last_discussion_number": 19166,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardCore.Commerce": {
+          "rows": 38,
+          "last_discussion_number": 716,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardCore.Commerce.Translations": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardCore.Extensions": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardCore.Samples": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardCore.Translations": {
+          "rows": 1,
+          "last_discussion_number": 114,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardCore.Website": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/OrchardDoc": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/TryOrchardCore": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/modules": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcms/themes": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Modules": {
+          "rows": 2,
+          "last_discussion_number": 152,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib.PoExtractor": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Samples": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Testing": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Themes": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Translations": {
+          "rows": 0,
+          "last_discussion_number": 0,
+          "discussions_enabled": true
+        }
+      }
+    },
+    "github-issues": {
+      "captured_at": "2026-04-23T03:40:21Z",
+      "per_repo": {
+        "orchardcms/OrchardCore": {
+          "rows": 7363,
+          "last_issue_number": 19177
+        },
+        "orchardcms/OrchardCore.Commerce": {
+          "rows": 281,
+          "last_issue_number": 728
+        },
+        "orchardcms/OrchardCore.Commerce.Translations": {
+          "rows": 0,
+          "last_issue_number": 0
+        },
+        "orchardcms/OrchardCore.Extensions": {
+          "rows": 0,
+          "last_issue_number": 0
+        },
+        "orchardcms/OrchardCore.Samples": {
+          "rows": 27,
+          "last_issue_number": 49
+        },
+        "orchardcms/OrchardCore.Translations": {
+          "rows": 28,
+          "last_issue_number": 110
+        },
+        "orchardcms/OrchardCore.Website": {
+          "rows": 7,
+          "last_issue_number": 13
+        },
+        "orchardcms/OrchardDoc": {
+          "rows": 125,
+          "last_issue_number": 367
+        },
+        "orchardcms/TryOrchardCore": {
+          "rows": 5,
+          "last_issue_number": 6
+        },
+        "orchardcms/modules": {
+          "rows": 0,
+          "last_issue_number": 0
+        },
+        "orchardcms/themes": {
+          "rows": 0,
+          "last_issue_number": 0
+        },
+        "orchardcorecontrib/OrchardCoreContrib": {
+          "rows": 13,
+          "last_issue_number": 73
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Modules": {
+          "rows": 97,
+          "last_issue_number": 219
+        },
+        "orchardcorecontrib/OrchardCoreContrib.PoExtractor": {
+          "rows": 51,
+          "last_issue_number": 108
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Samples": {
+          "rows": 0,
+          "last_issue_number": 0
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Testing": {
+          "rows": 3,
+          "last_issue_number": 10
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Themes": {
+          "rows": 14,
+          "last_issue_number": 26
+        },
+        "orchardcorecontrib/OrchardCoreContrib.Translations": {
+          "rows": 0,
+          "last_issue_number": 0
+        }
+      }
+    }
+  }
+}

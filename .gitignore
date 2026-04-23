@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+
+# Claude Code — local, per-user
+.claude/settings.local.json
+.claude/worktrees/
+
+# RepoQL — local runtime state (cache, sockets, index, logs)
+.repoql/cache/
+
+# Obsidian — per-user vault state
+.obsidian/
